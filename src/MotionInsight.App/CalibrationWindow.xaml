@@ -1,0 +1,79 @@
+<Window x:Class="MotionInsight.App.CalibrationWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:helix="clr-namespace:HelixToolkit.Wpf;assembly=HelixToolkit.Wpf"
+        Title="MotionInsight Studio | Adaptive Calibration" Width="1360" Height="850"
+        MinWidth="1050" MinHeight="720" WindowStartupLocation="CenterOwner"
+        Background="#0F172A" Foreground="#F1F5F9" FontFamily="Segoe UI">
+    <Window.Resources>
+        <Style TargetType="ComboBox"><Setter Property="Margin" Value="0,4,12,0"/><Setter Property="MinWidth" Value="86"/><Setter Property="Padding" Value="5"/></Style>
+        <Style TargetType="Button"><Setter Property="Padding" Value="12,7"/><Setter Property="Background" Value="#38BDF8"/><Setter Property="Foreground" Value="#0F172A"/></Style>
+        <Style x:Key="Panel" TargetType="Border"><Setter Property="Background" Value="#1E293B"/><Setter Property="CornerRadius" Value="8"/><Setter Property="Padding" Value="16"/><Setter Property="Margin" Value="5"/></Style>
+    </Window.Resources>
+    <Grid Margin="18">
+        <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+        <StackPanel Margin="5,0,5,12">
+            <TextBlock Text="Adaptive Optical Calibration" FontSize="27" FontWeight="SemiBold"/>
+            <TextBlock Text="Synthetic laser marking benchmark | Independent validation points | No hardware connected" Foreground="#94A3B8"/>
+        </StackPanel>
+        <Border Grid.Row="1" Style="{StaticResource Panel}">
+            <WrapPanel x:Name="Selectors">
+                <StackPanel><TextBlock Text="Distortion"/><ComboBox x:Name="ScenarioBox" Width="130"><ComboBoxItem Content="smooth"/><ComboBoxItem Content="localized"/><ComboBoxItem Content="mixed"/></ComboBox></StackPanel>
+                <StackPanel><TextBlock Text="Seed"/><ComboBox x:Name="SeedBox"/></StackPanel>
+                <StackPanel><TextBlock Text="Measurements"/><ComboBox x:Name="BudgetBox"/></StackPanel>
+                <StackPanel><TextBlock Text="Sampling strategy"/><ComboBox x:Name="StrategyBox" Width="150"><ComboBoxItem Content="Uniform"/><ComboBoxItem Content="Adaptive"/></ComboBox></StackPanel>
+                <StackPanel><TextBlock Text="Inspect a measured point"/><ComboBox x:Name="PointBox" Width="240"/></StackPanel>
+                <Button x:Name="InspectButton" Content="Inspect mark" VerticalAlignment="Bottom" Click="Inspect_Click"/>
+                <Button Content="Spatial maps" Margin="10,0,0,0" VerticalAlignment="Bottom" Click="OpenSpatialMaps_Click"/>
+                <Button Content="Optimize calibration" Margin="10,0,0,0" VerticalAlignment="Bottom" Click="OpenOptimizer_Click"/>
+                <Button Content="Decision support" Margin="10,0,0,0" VerticalAlignment="Bottom" Click="OpenDecision_Click"/>
+            </WrapPanel>
+        </Border>
+        <Grid Grid.Row="2">
+            <Grid.ColumnDefinitions><ColumnDefinition Width="6*"/><ColumnDefinition Width="5*"/></Grid.ColumnDefinitions>
+            <Border Style="{StaticResource Panel}">
+                <Grid>
+                    <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+                    <StackPanel><TextBlock Text="Virtual calibration plate | 100 × 100 mm" FontSize="18" FontWeight="SemiBold"/><TextBlock Text="Measured displacement magnitude at acquired nominal XY positions" Foreground="#94A3B8" TextWrapping="Wrap"/></StackPanel>
+                    <helix:HelixViewport3D x:Name="PlateViewport" Grid.Row="1" Margin="0,10" ShowCoordinateSystem="True" ShowViewCube="True" ModelUpDirection="0,0,1" ZoomExtentsWhenLoaded="False" Background="#111827">
+                        <helix:HelixViewport3D.Camera><PerspectiveCamera Position="110,-145,145" LookDirection="-110,145,-145" UpDirection="0,0,1" FieldOfView="55"/></helix:HelixViewport3D.Camera>
+                        <helix:DefaultLights/>
+                    </helix:HelixViewport3D>
+                    <StackPanel Grid.Row="2">
+                        <WrapPanel><TextBlock Text="● 0–10 µm   " Foreground="#38BDF8"/><TextBlock Text="● &gt;10–25 µm   " Foreground="#FBBF24"/><TextBlock Text="● &gt;25 µm   " Foreground="#F87171"/><TextBlock Text="□ Selected" Foreground="#F1F5F9"/></WrapPanel>
+                        <TextBlock Text="Displacement arrows are magnified 100× for visibility. Plate and nominal coordinates use millimeters." Foreground="#94A3B8" TextWrapping="Wrap" FontSize="12"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+            <ScrollViewer Grid.Column="1" VerticalScrollBarVisibility="Auto">
+                <StackPanel>
+                    <Border Style="{StaticResource Panel}">
+                        <StackPanel>
+                            <TextBlock Text="Independent validation | RMS residual error" FontSize="18" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                            <UniformGrid Columns="2" Margin="0,10,0,10">
+                                <StackPanel><TextBlock Text="Uniform RBF" Foreground="#94A3B8"/><TextBlock x:Name="RbfText" FontSize="27"/></StackPanel>
+                                <StackPanel><TextBlock Text="Adaptive GP" Foreground="#94A3B8"/><TextBlock x:Name="AdaptiveText" FontSize="27"/></StackPanel>
+                            </UniformGrid>
+                            <TextBlock x:Name="ComparisonText" TextWrapping="Wrap" Foreground="#CBD5E1"/>
+                            <TextBlock x:Name="OtherMetricsText" Margin="0,8,0,0" TextWrapping="Wrap" Foreground="#94A3B8"/>
+                        </StackPanel>
+                    </Border>
+                    <Border Style="{StaticResource Panel}">
+                        <StackPanel>
+                            <TextBlock Text="Virtual camera | Selected mark" FontSize="18" FontWeight="SemiBold"/>
+                            <TextBlock x:Name="SelectedText" Margin="0,8,0,8" TextWrapping="Wrap"/>
+                            <UniformGrid Columns="3">
+                                <StackPanel Margin="3"><TextBlock Text="Camera crop" Foreground="#CBD5E1"/><Image x:Name="CameraImage" Height="140" Stretch="Uniform" RenderOptions.BitmapScalingMode="NearestNeighbor"/></StackPanel>
+                                <StackPanel Margin="3"><TextBlock Text="Segmentation" Foreground="#CBD5E1"/><Image x:Name="MaskImage" Height="140" Stretch="Uniform" RenderOptions.BitmapScalingMode="NearestNeighbor"/></StackPanel>
+                                <StackPanel Margin="3"><TextBlock Text="Measurement" Foreground="#CBD5E1"/><Image x:Name="OverlayImage" Height="140" Stretch="Uniform" RenderOptions.BitmapScalingMode="NearestNeighbor"/></StackPanel>
+                            </UniformGrid>
+                            <TextBlock Text="Blue cross: nominal position | Red cross: measured centroid | Green: contour" Foreground="#94A3B8" TextWrapping="Wrap" Margin="0,6"/>
+                            <TextBlock x:Name="InspectionStatus" Foreground="#38BDF8" TextWrapping="Wrap"/>
+                        </StackPanel>
+                    </Border>
+                </StackPanel>
+            </ScrollViewer>
+        </Grid>
+        <TextBlock x:Name="StatusText" Grid.Row="3" Margin="5,8,5,0" Foreground="#94A3B8" TextWrapping="Wrap"/>
+    </Grid>
+</Window>

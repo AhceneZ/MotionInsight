@@ -1,0 +1,2527 @@
+{
+  "plate_mm": 100.0,
+  "measurement_noise_um": 0.5,
+  "illustrative_rms_target_um": 5.0,
+  "results": [
+    {
+      "scenario": "smooth",
+      "seed": 11,
+      "method": "Linear",
+      "points": 16,
+      "rms_um": 2.411356323755841,
+      "max_um": 4.452688676142074,
+      "p95_um": 3.6264116695587907,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 11,
+      "method": "RBF",
+      "points": 16,
+      "rms_um": 1.4219143806790266,
+      "max_um": 3.6097911608759166,
+      "p95_um": 2.969400365540752,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 11,
+      "method": "Uniform GP",
+      "points": 16,
+      "rms_um": 2.2663799375282214,
+      "max_um": 6.927094377720329,
+      "p95_um": 4.566644365618035,
+      "within_5um_pct": 95.93333333333334
+    },
+    {
+      "scenario": "smooth",
+      "seed": 11,
+      "method": "Adaptive GP",
+      "points": 16,
+      "rms_um": 2.2663799375282214,
+      "max_um": 6.927094377720329,
+      "p95_um": 4.566644365618035,
+      "within_5um_pct": 95.93333333333334
+    },
+    {
+      "scenario": "smooth",
+      "seed": 11,
+      "method": "Linear",
+      "points": 25,
+      "rms_um": 1.60152818006019,
+      "max_um": 3.6436465340951676,
+      "p95_um": 2.7903404471700366,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 11,
+      "method": "RBF",
+      "points": 25,
+      "rms_um": 0.8459117084577091,
+      "max_um": 2.3601720456165283,
+      "p95_um": 1.6484003987547682,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 11,
+      "method": "Uniform GP",
+      "points": 25,
+      "rms_um": 2.815317401170184,
+      "max_um": 8.284270676946884,
+      "p95_um": 6.180171346779629,
+      "within_5um_pct": 90.73333333333333
+    },
+    {
+      "scenario": "smooth",
+      "seed": 11,
+      "method": "Adaptive GP",
+      "points": 25,
+      "rms_um": 1.7038706181626198,
+      "max_um": 5.717752748922804,
+      "p95_um": 3.3774909785504232,
+      "within_5um_pct": 99.53333333333333
+    },
+    {
+      "scenario": "smooth",
+      "seed": 11,
+      "method": "Linear",
+      "points": 36,
+      "rms_um": 1.298308558706608,
+      "max_um": 3.447217950063272,
+      "p95_um": 2.154646884403584,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 11,
+      "method": "RBF",
+      "points": 36,
+      "rms_um": 0.7332749484819459,
+      "max_um": 1.9896935478025242,
+      "p95_um": 1.440178083312279,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 11,
+      "method": "Uniform GP",
+      "points": 36,
+      "rms_um": 2.548726342370598,
+      "max_um": 8.500965082094176,
+      "p95_um": 5.804448707091862,
+      "within_5um_pct": 92.80000000000001
+    },
+    {
+      "scenario": "smooth",
+      "seed": 11,
+      "method": "Adaptive GP",
+      "points": 36,
+      "rms_um": 1.4971686715335135,
+      "max_um": 5.895967395058624,
+      "p95_um": 3.0382976027093815,
+      "within_5um_pct": 99.53333333333333
+    },
+    {
+      "scenario": "smooth",
+      "seed": 11,
+      "method": "Linear",
+      "points": 49,
+      "rms_um": 0.9148247780655488,
+      "max_um": 2.699041571462652,
+      "p95_um": 1.7406412928583266,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 11,
+      "method": "RBF",
+      "points": 49,
+      "rms_um": 0.6023632804015558,
+      "max_um": 1.7349703988375194,
+      "p95_um": 1.1005440331041727,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 11,
+      "method": "Uniform GP",
+      "points": 49,
+      "rms_um": 2.022563462114976,
+      "max_um": 7.307298805999425,
+      "p95_um": 4.693665320586581,
+      "within_5um_pct": 96.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 11,
+      "method": "Adaptive GP",
+      "points": 49,
+      "rms_um": 1.2911092144390217,
+      "max_um": 3.772959275721667,
+      "p95_um": 2.5466607928066574,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 11,
+      "method": "Linear",
+      "points": 64,
+      "rms_um": 0.7070679800289842,
+      "max_um": 2.0852622856745007,
+      "p95_um": 1.3663342790571231,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 11,
+      "method": "RBF",
+      "points": 64,
+      "rms_um": 0.5866888794194112,
+      "max_um": 1.6942238683051583,
+      "p95_um": 1.0583383428471196,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 11,
+      "method": "Uniform GP",
+      "points": 64,
+      "rms_um": 1.5477221573603175,
+      "max_um": 6.488497022448921,
+      "p95_um": 3.4270707611680518,
+      "within_5um_pct": 98.2
+    },
+    {
+      "scenario": "smooth",
+      "seed": 11,
+      "method": "Adaptive GP",
+      "points": 64,
+      "rms_um": 0.8949226423309011,
+      "max_um": 2.3287694088151265,
+      "p95_um": 1.5632463026414387,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 11,
+      "method": "Linear",
+      "points": 81,
+      "rms_um": 0.7320171566073442,
+      "max_um": 1.989259542940276,
+      "p95_um": 1.278540914301615,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 11,
+      "method": "RBF",
+      "points": 81,
+      "rms_um": 0.6410375360585209,
+      "max_um": 1.607999683650915,
+      "p95_um": 1.140452489641467,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 11,
+      "method": "Uniform GP",
+      "points": 81,
+      "rms_um": 1.2327382251507313,
+      "max_um": 5.15336625621871,
+      "p95_um": 2.3031014190924974,
+      "within_5um_pct": 99.86666666666667
+    },
+    {
+      "scenario": "smooth",
+      "seed": 11,
+      "method": "Adaptive GP",
+      "points": 81,
+      "rms_um": 0.6924137417290119,
+      "max_um": 1.540667306497705,
+      "p95_um": 1.1725748512093548,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 11,
+      "method": "Linear",
+      "points": 100,
+      "rms_um": 0.5460858259783143,
+      "max_um": 1.7813196931546849,
+      "p95_um": 0.9636296353306424,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 11,
+      "method": "RBF",
+      "points": 100,
+      "rms_um": 0.4816955916208564,
+      "max_um": 1.4848940747758432,
+      "p95_um": 0.8358099885764119,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 11,
+      "method": "Uniform GP",
+      "points": 100,
+      "rms_um": 0.8110858825794716,
+      "max_um": 3.8914493498344727,
+      "p95_um": 1.4566553352363256,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 11,
+      "method": "Adaptive GP",
+      "points": 100,
+      "rms_um": 0.7361327648928111,
+      "max_um": 1.6483669731012691,
+      "p95_um": 1.2653737407718348,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 22,
+      "method": "Linear",
+      "points": 16,
+      "rms_um": 2.81341479593374,
+      "max_um": 5.059980368326209,
+      "p95_um": 4.09629871920273,
+      "within_5um_pct": 99.6
+    },
+    {
+      "scenario": "smooth",
+      "seed": 22,
+      "method": "RBF",
+      "points": 16,
+      "rms_um": 1.7966049415690533,
+      "max_um": 4.049764214083387,
+      "p95_um": 3.333617382968467,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 22,
+      "method": "Uniform GP",
+      "points": 16,
+      "rms_um": 2.568537957108492,
+      "max_um": 7.06071841805703,
+      "p95_um": 4.906435033736903,
+      "within_5um_pct": 95.46666666666667
+    },
+    {
+      "scenario": "smooth",
+      "seed": 22,
+      "method": "Adaptive GP",
+      "points": 16,
+      "rms_um": 2.568537957108492,
+      "max_um": 7.06071841805703,
+      "p95_um": 4.906435033736903,
+      "within_5um_pct": 95.46666666666667
+    },
+    {
+      "scenario": "smooth",
+      "seed": 22,
+      "method": "Linear",
+      "points": 25,
+      "rms_um": 1.6644746609214942,
+      "max_um": 3.561478823353145,
+      "p95_um": 2.8146911224513267,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 22,
+      "method": "RBF",
+      "points": 25,
+      "rms_um": 0.8430338223437489,
+      "max_um": 2.312634885937051,
+      "p95_um": 1.7795473710192076,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 22,
+      "method": "Uniform GP",
+      "points": 25,
+      "rms_um": 2.881967608395893,
+      "max_um": 8.41238497434855,
+      "p95_um": 6.339651262693239,
+      "within_5um_pct": 90.33333333333333
+    },
+    {
+      "scenario": "smooth",
+      "seed": 22,
+      "method": "Adaptive GP",
+      "points": 25,
+      "rms_um": 1.8681501157060862,
+      "max_um": 5.422848068111103,
+      "p95_um": 3.532690945374855,
+      "within_5um_pct": 99.86666666666667
+    },
+    {
+      "scenario": "smooth",
+      "seed": 22,
+      "method": "Linear",
+      "points": 36,
+      "rms_um": 1.2430915406247234,
+      "max_um": 2.960798072858924,
+      "p95_um": 2.023972607924171,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 22,
+      "method": "RBF",
+      "points": 36,
+      "rms_um": 0.7431559258943181,
+      "max_um": 1.9973978110190311,
+      "p95_um": 1.4386852277418851,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 22,
+      "method": "Uniform GP",
+      "points": 36,
+      "rms_um": 2.56479148262434,
+      "max_um": 8.432163625082627,
+      "p95_um": 6.012894927567161,
+      "within_5um_pct": 92.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 22,
+      "method": "Adaptive GP",
+      "points": 36,
+      "rms_um": 1.6692703813101952,
+      "max_um": 5.4381481683736475,
+      "p95_um": 3.345318866213152,
+      "within_5um_pct": 99.8
+    },
+    {
+      "scenario": "smooth",
+      "seed": 22,
+      "method": "Linear",
+      "points": 49,
+      "rms_um": 1.1920411462727365,
+      "max_um": 3.0929308357335707,
+      "p95_um": 2.0635771807856504,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 22,
+      "method": "RBF",
+      "points": 49,
+      "rms_um": 0.7122096969232982,
+      "max_um": 1.8417668479715557,
+      "p95_um": 1.2592327771365557,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 22,
+      "method": "Uniform GP",
+      "points": 49,
+      "rms_um": 2.1502482426715073,
+      "max_um": 7.24490931580754,
+      "p95_um": 4.8049844961408725,
+      "within_5um_pct": 95.73333333333333
+    },
+    {
+      "scenario": "smooth",
+      "seed": 22,
+      "method": "Adaptive GP",
+      "points": 49,
+      "rms_um": 1.4402620818374725,
+      "max_um": 3.961061315778909,
+      "p95_um": 2.795408936475678,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 22,
+      "method": "Linear",
+      "points": 64,
+      "rms_um": 0.8024338180322464,
+      "max_um": 2.228965481453409,
+      "p95_um": 1.4388145543411635,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 22,
+      "method": "RBF",
+      "points": 64,
+      "rms_um": 0.5892946035746974,
+      "max_um": 1.839159901900486,
+      "p95_um": 1.1641185109531604,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 22,
+      "method": "Uniform GP",
+      "points": 64,
+      "rms_um": 1.6182452759225068,
+      "max_um": 6.403497451021406,
+      "p95_um": 3.6572270893557013,
+      "within_5um_pct": 98.2
+    },
+    {
+      "scenario": "smooth",
+      "seed": 22,
+      "method": "Adaptive GP",
+      "points": 64,
+      "rms_um": 0.8804409390318532,
+      "max_um": 2.6358904031372514,
+      "p95_um": 1.7233227647300084,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 22,
+      "method": "Linear",
+      "points": 81,
+      "rms_um": 0.6608886612775723,
+      "max_um": 1.682799389308007,
+      "p95_um": 1.0968612138703782,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 22,
+      "method": "RBF",
+      "points": 81,
+      "rms_um": 0.5737757303047519,
+      "max_um": 1.4935872280371347,
+      "p95_um": 0.9770994957971763,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 22,
+      "method": "Uniform GP",
+      "points": 81,
+      "rms_um": 1.1944183878169177,
+      "max_um": 5.045259314310549,
+      "p95_um": 2.195763399599049,
+      "within_5um_pct": 99.93333333333332
+    },
+    {
+      "scenario": "smooth",
+      "seed": 22,
+      "method": "Adaptive GP",
+      "points": 81,
+      "rms_um": 0.6810923306122206,
+      "max_um": 1.6910752188451177,
+      "p95_um": 1.1378462685075925,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 22,
+      "method": "Linear",
+      "points": 100,
+      "rms_um": 0.6438575905852838,
+      "max_um": 1.518379696765826,
+      "p95_um": 1.1546970501741958,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 22,
+      "method": "RBF",
+      "points": 100,
+      "rms_um": 0.540224174385204,
+      "max_um": 1.4980749814810348,
+      "p95_um": 0.976766474059694,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 22,
+      "method": "Uniform GP",
+      "points": 100,
+      "rms_um": 0.87682589308092,
+      "max_um": 3.8852569323234514,
+      "p95_um": 1.4637062140313886,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 22,
+      "method": "Adaptive GP",
+      "points": 100,
+      "rms_um": 0.6899657773618911,
+      "max_um": 1.6918624834884437,
+      "p95_um": 1.1733281385582464,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 33,
+      "method": "Linear",
+      "points": 16,
+      "rms_um": 2.6052638009346243,
+      "max_um": 4.391046784972875,
+      "p95_um": 3.8597027623409788,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 33,
+      "method": "RBF",
+      "points": 16,
+      "rms_um": 1.563200158881866,
+      "max_um": 4.207534038889951,
+      "p95_um": 3.2365956802786475,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 33,
+      "method": "Uniform GP",
+      "points": 16,
+      "rms_um": 2.3436087595100505,
+      "max_um": 7.746734182934068,
+      "p95_um": 4.757037311391743,
+      "within_5um_pct": 95.66666666666667
+    },
+    {
+      "scenario": "smooth",
+      "seed": 33,
+      "method": "Adaptive GP",
+      "points": 16,
+      "rms_um": 2.3436087595100505,
+      "max_um": 7.746734182934068,
+      "p95_um": 4.757037311391743,
+      "within_5um_pct": 95.66666666666667
+    },
+    {
+      "scenario": "smooth",
+      "seed": 33,
+      "method": "Linear",
+      "points": 25,
+      "rms_um": 1.7601944847755417,
+      "max_um": 3.7181728588143756,
+      "p95_um": 2.9327112743102055,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 33,
+      "method": "RBF",
+      "points": 25,
+      "rms_um": 0.9054048604496305,
+      "max_um": 2.8303389547639997,
+      "p95_um": 1.799691522909515,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 33,
+      "method": "Uniform GP",
+      "points": 25,
+      "rms_um": 2.9059181943289936,
+      "max_um": 9.055080344107498,
+      "p95_um": 6.333292215460569,
+      "within_5um_pct": 90.73333333333333
+    },
+    {
+      "scenario": "smooth",
+      "seed": 33,
+      "method": "Adaptive GP",
+      "points": 25,
+      "rms_um": 1.6324105249118013,
+      "max_um": 6.150201133275606,
+      "p95_um": 3.090906640912867,
+      "within_5um_pct": 99.73333333333333
+    },
+    {
+      "scenario": "smooth",
+      "seed": 33,
+      "method": "Linear",
+      "points": 36,
+      "rms_um": 1.1412636578227155,
+      "max_um": 2.636149420987936,
+      "p95_um": 1.94491168649922,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 33,
+      "method": "RBF",
+      "points": 36,
+      "rms_um": 0.6501129717882946,
+      "max_um": 1.9395818083220886,
+      "p95_um": 1.192271807348231,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 33,
+      "method": "Uniform GP",
+      "points": 36,
+      "rms_um": 2.388483388150148,
+      "max_um": 8.40942384842507,
+      "p95_um": 5.6184233265134145,
+      "within_5um_pct": 93.73333333333333
+    },
+    {
+      "scenario": "smooth",
+      "seed": 33,
+      "method": "Adaptive GP",
+      "points": 36,
+      "rms_um": 1.475677155677773,
+      "max_um": 6.617292180819169,
+      "p95_um": 2.99264761602059,
+      "within_5um_pct": 99.53333333333333
+    },
+    {
+      "scenario": "smooth",
+      "seed": 33,
+      "method": "Linear",
+      "points": 49,
+      "rms_um": 1.0580610276306464,
+      "max_um": 2.8774594307223555,
+      "p95_um": 1.8818002400256952,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 33,
+      "method": "RBF",
+      "points": 49,
+      "rms_um": 0.6550697075998259,
+      "max_um": 2.127691393280242,
+      "p95_um": 1.2490688331335693,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 33,
+      "method": "Uniform GP",
+      "points": 49,
+      "rms_um": 2.0862629675866495,
+      "max_um": 7.998828041522324,
+      "p95_um": 4.4980905937094775,
+      "within_5um_pct": 96.39999999999999
+    },
+    {
+      "scenario": "smooth",
+      "seed": 33,
+      "method": "Adaptive GP",
+      "points": 49,
+      "rms_um": 1.3732212899060214,
+      "max_um": 3.570924529033908,
+      "p95_um": 2.7558181817336753,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 33,
+      "method": "Linear",
+      "points": 64,
+      "rms_um": 0.7570728578382676,
+      "max_um": 1.925829669203801,
+      "p95_um": 1.322466165445664,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 33,
+      "method": "RBF",
+      "points": 64,
+      "rms_um": 0.6349367926026354,
+      "max_um": 1.6229227361336604,
+      "p95_um": 1.2125092833016613,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 33,
+      "method": "Uniform GP",
+      "points": 64,
+      "rms_um": 1.4766317907118272,
+      "max_um": 6.522781126835137,
+      "p95_um": 2.989726930445741,
+      "within_5um_pct": 98.8
+    },
+    {
+      "scenario": "smooth",
+      "seed": 33,
+      "method": "Adaptive GP",
+      "points": 64,
+      "rms_um": 0.9194158135488387,
+      "max_um": 2.718007405504985,
+      "p95_um": 2.0287259797811674,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 33,
+      "method": "Linear",
+      "points": 81,
+      "rms_um": 0.6833227965135572,
+      "max_um": 1.7401755830180252,
+      "p95_um": 1.2001795086126092,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 33,
+      "method": "RBF",
+      "points": 81,
+      "rms_um": 0.5793392135534805,
+      "max_um": 1.7153736365606387,
+      "p95_um": 1.0281903340046066,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 33,
+      "method": "Uniform GP",
+      "points": 81,
+      "rms_um": 1.1802767552528008,
+      "max_um": 5.500083180822399,
+      "p95_um": 2.2381816826146497,
+      "within_5um_pct": 99.86666666666667
+    },
+    {
+      "scenario": "smooth",
+      "seed": 33,
+      "method": "Adaptive GP",
+      "points": 81,
+      "rms_um": 0.6871593456805936,
+      "max_um": 1.6392014056008866,
+      "p95_um": 1.2427206966814517,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 33,
+      "method": "Linear",
+      "points": 100,
+      "rms_um": 0.6141687617442965,
+      "max_um": 1.7870321252732633,
+      "p95_um": 1.1551889421122912,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 33,
+      "method": "RBF",
+      "points": 100,
+      "rms_um": 0.5870544039441311,
+      "max_um": 1.7872057709942182,
+      "p95_um": 1.034034405435668,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 33,
+      "method": "Uniform GP",
+      "points": 100,
+      "rms_um": 0.9220624631807642,
+      "max_um": 3.692681449182335,
+      "p95_um": 1.713337509494428,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "smooth",
+      "seed": 33,
+      "method": "Adaptive GP",
+      "points": 100,
+      "rms_um": 0.7260277294914199,
+      "max_um": 1.6329545774412484,
+      "p95_um": 1.230263945489024,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "localized",
+      "seed": 11,
+      "method": "Linear",
+      "points": 16,
+      "rms_um": 7.183503592141672,
+      "max_um": 40.58238818926678,
+      "p95_um": 16.79990962515821,
+      "within_5um_pct": 86.86666666666667
+    },
+    {
+      "scenario": "localized",
+      "seed": 11,
+      "method": "RBF",
+      "points": 16,
+      "rms_um": 6.707533401542186,
+      "max_um": 38.67328042144906,
+      "p95_um": 14.557678988081715,
+      "within_5um_pct": 88.6
+    },
+    {
+      "scenario": "localized",
+      "seed": 11,
+      "method": "Uniform GP",
+      "points": 16,
+      "rms_um": 7.069688085436484,
+      "max_um": 40.43365667084028,
+      "p95_um": 16.0054774192518,
+      "within_5um_pct": 89.06666666666668
+    },
+    {
+      "scenario": "localized",
+      "seed": 11,
+      "method": "Adaptive GP",
+      "points": 16,
+      "rms_um": 7.069688085436484,
+      "max_um": 40.43365667084028,
+      "p95_um": 16.0054774192518,
+      "within_5um_pct": 89.06666666666668
+    },
+    {
+      "scenario": "localized",
+      "seed": 11,
+      "method": "Linear",
+      "points": 25,
+      "rms_um": 3.8385646377286338,
+      "max_um": 16.859122278373597,
+      "p95_um": 10.048930646837091,
+      "within_5um_pct": 85.73333333333333
+    },
+    {
+      "scenario": "localized",
+      "seed": 11,
+      "method": "RBF",
+      "points": 25,
+      "rms_um": 3.646547204793166,
+      "max_um": 15.181952002893984,
+      "p95_um": 9.970016734434038,
+      "within_5um_pct": 88.4
+    },
+    {
+      "scenario": "localized",
+      "seed": 11,
+      "method": "Uniform GP",
+      "points": 25,
+      "rms_um": 3.207664056336677,
+      "max_um": 13.475512457614148,
+      "p95_um": 8.231029129834523,
+      "within_5um_pct": 90.60000000000001
+    },
+    {
+      "scenario": "localized",
+      "seed": 11,
+      "method": "Adaptive GP",
+      "points": 25,
+      "rms_um": 2.4616843053882347,
+      "max_um": 13.983458796716034,
+      "p95_um": 5.441631369695123,
+      "within_5um_pct": 93.73333333333333
+    },
+    {
+      "scenario": "localized",
+      "seed": 11,
+      "method": "Linear",
+      "points": 36,
+      "rms_um": 4.956623172060478,
+      "max_um": 31.731506933670385,
+      "p95_um": 7.770487220091263,
+      "within_5um_pct": 90.66666666666666
+    },
+    {
+      "scenario": "localized",
+      "seed": 11,
+      "method": "RBF",
+      "points": 36,
+      "rms_um": 4.1461283755458735,
+      "max_um": 26.45322607273618,
+      "p95_um": 5.6313408614189004,
+      "within_5um_pct": 93.13333333333334
+    },
+    {
+      "scenario": "localized",
+      "seed": 11,
+      "method": "Uniform GP",
+      "points": 36,
+      "rms_um": 4.130956073503002,
+      "max_um": 26.05799185894807,
+      "p95_um": 5.526919376248471,
+      "within_5um_pct": 93.8
+    },
+    {
+      "scenario": "localized",
+      "seed": 11,
+      "method": "Adaptive GP",
+      "points": 36,
+      "rms_um": 1.1937925282325181,
+      "max_um": 4.999155820389792,
+      "p95_um": 1.990758356735551,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "localized",
+      "seed": 11,
+      "method": "Linear",
+      "points": 49,
+      "rms_um": 2.3397463302262462,
+      "max_um": 15.058783265012275,
+      "p95_um": 5.610103791662064,
+      "within_5um_pct": 93.26666666666667
+    },
+    {
+      "scenario": "localized",
+      "seed": 11,
+      "method": "RBF",
+      "points": 49,
+      "rms_um": 1.3115077800687647,
+      "max_um": 6.669409634640864,
+      "p95_um": 3.294510195984559,
+      "within_5um_pct": 99.06666666666666
+    },
+    {
+      "scenario": "localized",
+      "seed": 11,
+      "method": "Uniform GP",
+      "points": 49,
+      "rms_um": 1.3562273383706878,
+      "max_um": 5.261611451130099,
+      "p95_um": 2.8226864638751272,
+      "within_5um_pct": 99.46666666666667
+    },
+    {
+      "scenario": "localized",
+      "seed": 11,
+      "method": "Adaptive GP",
+      "points": 49,
+      "rms_um": 1.0028629781268406,
+      "max_um": 2.64235125742233,
+      "p95_um": 1.6468707976926655,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "localized",
+      "seed": 11,
+      "method": "Linear",
+      "points": 64,
+      "rms_um": 2.586329909076084,
+      "max_um": 18.676804214904703,
+      "p95_um": 5.117706602898027,
+      "within_5um_pct": 94.73333333333333
+    },
+    {
+      "scenario": "localized",
+      "seed": 11,
+      "method": "RBF",
+      "points": 64,
+      "rms_um": 1.5050834233454111,
+      "max_um": 10.203741118843668,
+      "p95_um": 3.262048751393812,
+      "within_5um_pct": 97.73333333333333
+    },
+    {
+      "scenario": "localized",
+      "seed": 11,
+      "method": "Uniform GP",
+      "points": 64,
+      "rms_um": 1.3833840458948077,
+      "max_um": 7.822783469656928,
+      "p95_um": 2.9411147722235143,
+      "within_5um_pct": 98.93333333333332
+    },
+    {
+      "scenario": "localized",
+      "seed": 11,
+      "method": "Adaptive GP",
+      "points": 64,
+      "rms_um": 0.7636763262111763,
+      "max_um": 1.9431479171334454,
+      "p95_um": 1.3683014691092799,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "localized",
+      "seed": 11,
+      "method": "Linear",
+      "points": 81,
+      "rms_um": 1.9845312920957685,
+      "max_um": 13.401689029372566,
+      "p95_um": 3.923614016322517,
+      "within_5um_pct": 96.46666666666667
+    },
+    {
+      "scenario": "localized",
+      "seed": 11,
+      "method": "RBF",
+      "points": 81,
+      "rms_um": 0.9274728869720003,
+      "max_um": 5.051929115751807,
+      "p95_um": 1.532041807150892,
+      "within_5um_pct": 99.93333333333332
+    },
+    {
+      "scenario": "localized",
+      "seed": 11,
+      "method": "Uniform GP",
+      "points": 81,
+      "rms_um": 0.9173051993560143,
+      "max_um": 2.9064927694061815,
+      "p95_um": 1.5883642368523274,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "localized",
+      "seed": 11,
+      "method": "Adaptive GP",
+      "points": 81,
+      "rms_um": 0.6380542953917308,
+      "max_um": 1.7630619781683585,
+      "p95_um": 1.1308977011390602,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "localized",
+      "seed": 11,
+      "method": "Linear",
+      "points": 100,
+      "rms_um": 1.3694965282874279,
+      "max_um": 9.977348619810972,
+      "p95_um": 2.769852084171697,
+      "within_5um_pct": 97.93333333333332
+    },
+    {
+      "scenario": "localized",
+      "seed": 11,
+      "method": "RBF",
+      "points": 100,
+      "rms_um": 0.6971388492396722,
+      "max_um": 3.4227899966029174,
+      "p95_um": 1.4330359057182012,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "localized",
+      "seed": 11,
+      "method": "Uniform GP",
+      "points": 100,
+      "rms_um": 0.6870252078488316,
+      "max_um": 2.224850812897537,
+      "p95_um": 1.2151683049388222,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "localized",
+      "seed": 11,
+      "method": "Adaptive GP",
+      "points": 100,
+      "rms_um": 0.6264983491238622,
+      "max_um": 1.7641471718789627,
+      "p95_um": 1.1444842397095254,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "localized",
+      "seed": 22,
+      "method": "Linear",
+      "points": 16,
+      "rms_um": 4.273192965491475,
+      "max_um": 36.88229216559303,
+      "p95_um": 7.4610888563692574,
+      "within_5um_pct": 87.8
+    },
+    {
+      "scenario": "localized",
+      "seed": 22,
+      "method": "RBF",
+      "points": 16,
+      "rms_um": 4.50645396578191,
+      "max_um": 34.30167944166732,
+      "p95_um": 9.278603451570866,
+      "within_5um_pct": 85.13333333333334
+    },
+    {
+      "scenario": "localized",
+      "seed": 22,
+      "method": "Uniform GP",
+      "points": 16,
+      "rms_um": 4.278542684635276,
+      "max_um": 35.483302131280404,
+      "p95_um": 8.06172688591007,
+      "within_5um_pct": 90.4
+    },
+    {
+      "scenario": "localized",
+      "seed": 22,
+      "method": "Adaptive GP",
+      "points": 16,
+      "rms_um": 4.278542684635276,
+      "max_um": 35.483302131280404,
+      "p95_um": 8.06172688591007,
+      "within_5um_pct": 90.4
+    },
+    {
+      "scenario": "localized",
+      "seed": 22,
+      "method": "Linear",
+      "points": 25,
+      "rms_um": 4.5513142246752185,
+      "max_um": 39.70744698945865,
+      "p95_um": 7.21499025927964,
+      "within_5um_pct": 90.53333333333333
+    },
+    {
+      "scenario": "localized",
+      "seed": 22,
+      "method": "RBF",
+      "points": 25,
+      "rms_um": 4.423871009750777,
+      "max_um": 39.7496864182164,
+      "p95_um": 7.219653254620613,
+      "within_5um_pct": 91.8
+    },
+    {
+      "scenario": "localized",
+      "seed": 22,
+      "method": "Uniform GP",
+      "points": 25,
+      "rms_um": 4.497056010618816,
+      "max_um": 39.82200266610102,
+      "p95_um": 7.279170569596095,
+      "within_5um_pct": 92.33333333333333
+    },
+    {
+      "scenario": "localized",
+      "seed": 22,
+      "method": "Adaptive GP",
+      "points": 25,
+      "rms_um": 3.0378267217663484,
+      "max_um": 13.42470883139913,
+      "p95_um": 7.083285390848115,
+      "within_5um_pct": 90.53333333333333
+    },
+    {
+      "scenario": "localized",
+      "seed": 22,
+      "method": "Linear",
+      "points": 36,
+      "rms_um": 3.6350983888419846,
+      "max_um": 29.157946101613046,
+      "p95_um": 5.395855584664376,
+      "within_5um_pct": 94.46666666666667
+    },
+    {
+      "scenario": "localized",
+      "seed": 22,
+      "method": "RBF",
+      "points": 36,
+      "rms_um": 3.349025612097753,
+      "max_um": 25.502934640409947,
+      "p95_um": 7.4186209976831865,
+      "within_5um_pct": 92.46666666666667
+    },
+    {
+      "scenario": "localized",
+      "seed": 22,
+      "method": "Uniform GP",
+      "points": 36,
+      "rms_um": 3.4944265339106346,
+      "max_um": 24.58132233334871,
+      "p95_um": 7.515476476847398,
+      "within_5um_pct": 92.80000000000001
+    },
+    {
+      "scenario": "localized",
+      "seed": 22,
+      "method": "Adaptive GP",
+      "points": 36,
+      "rms_um": 1.0451173757089722,
+      "max_um": 3.7390050481436736,
+      "p95_um": 1.8434366690472312,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "localized",
+      "seed": 22,
+      "method": "Linear",
+      "points": 49,
+      "rms_um": 2.5926856074737414,
+      "max_um": 25.96352770502029,
+      "p95_um": 3.4150065421809805,
+      "within_5um_pct": 96.0
+    },
+    {
+      "scenario": "localized",
+      "seed": 22,
+      "method": "RBF",
+      "points": 49,
+      "rms_um": 2.6266766368503154,
+      "max_um": 23.36959462267293,
+      "p95_um": 5.185430780765395,
+      "within_5um_pct": 94.73333333333333
+    },
+    {
+      "scenario": "localized",
+      "seed": 22,
+      "method": "Uniform GP",
+      "points": 49,
+      "rms_um": 2.7400287961742085,
+      "max_um": 21.610671639637086,
+      "p95_um": 5.184809400108216,
+      "within_5um_pct": 94.8
+    },
+    {
+      "scenario": "localized",
+      "seed": 22,
+      "method": "Adaptive GP",
+      "points": 49,
+      "rms_um": 1.077572784680997,
+      "max_um": 3.6262261462528387,
+      "p95_um": 1.766368756959949,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "localized",
+      "seed": 22,
+      "method": "Linear",
+      "points": 64,
+      "rms_um": 2.068365706703507,
+      "max_um": 20.555157806112543,
+      "p95_um": 3.9980603770978926,
+      "within_5um_pct": 95.86666666666666
+    },
+    {
+      "scenario": "localized",
+      "seed": 22,
+      "method": "RBF",
+      "points": 64,
+      "rms_um": 1.7290704275713324,
+      "max_um": 17.02436038222966,
+      "p95_um": 3.463698225881548,
+      "within_5um_pct": 96.6
+    },
+    {
+      "scenario": "localized",
+      "seed": 22,
+      "method": "Uniform GP",
+      "points": 64,
+      "rms_um": 1.751316175545323,
+      "max_um": 14.094584079511746,
+      "p95_um": 3.383131402593502,
+      "within_5um_pct": 97.6
+    },
+    {
+      "scenario": "localized",
+      "seed": 22,
+      "method": "Adaptive GP",
+      "points": 64,
+      "rms_um": 0.8914282064855547,
+      "max_um": 4.179383163752129,
+      "p95_um": 1.3647385072191203,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "localized",
+      "seed": 22,
+      "method": "Linear",
+      "points": 81,
+      "rms_um": 2.332272810157048,
+      "max_um": 23.73441337110777,
+      "p95_um": 4.425604481593126,
+      "within_5um_pct": 95.8
+    },
+    {
+      "scenario": "localized",
+      "seed": 22,
+      "method": "RBF",
+      "points": 81,
+      "rms_um": 1.7043804878874635,
+      "max_um": 16.482436887460896,
+      "p95_um": 3.386714056748462,
+      "within_5um_pct": 98.26666666666667
+    },
+    {
+      "scenario": "localized",
+      "seed": 22,
+      "method": "Uniform GP",
+      "points": 81,
+      "rms_um": 1.6112834732821923,
+      "max_um": 14.066496874101084,
+      "p95_um": 2.957354170445765,
+      "within_5um_pct": 98.33333333333333
+    },
+    {
+      "scenario": "localized",
+      "seed": 22,
+      "method": "Adaptive GP",
+      "points": 81,
+      "rms_um": 0.8895982327530602,
+      "max_um": 4.130084417096994,
+      "p95_um": 1.6919354716415358,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "localized",
+      "seed": 22,
+      "method": "Linear",
+      "points": 100,
+      "rms_um": 1.2165810078622064,
+      "max_um": 12.562065978007373,
+      "p95_um": 2.0932384879862598,
+      "within_5um_pct": 99.0
+    },
+    {
+      "scenario": "localized",
+      "seed": 22,
+      "method": "RBF",
+      "points": 100,
+      "rms_um": 0.8185317171997397,
+      "max_um": 8.11545478582108,
+      "p95_um": 1.327948542870663,
+      "within_5um_pct": 99.6
+    },
+    {
+      "scenario": "localized",
+      "seed": 22,
+      "method": "Uniform GP",
+      "points": 100,
+      "rms_um": 0.7609268676430504,
+      "max_um": 4.554878296383428,
+      "p95_um": 1.4535320761287898,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "localized",
+      "seed": 22,
+      "method": "Adaptive GP",
+      "points": 100,
+      "rms_um": 0.7070571370267568,
+      "max_um": 1.7830405297092116,
+      "p95_um": 1.2127969743577653,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "localized",
+      "seed": 33,
+      "method": "Linear",
+      "points": 16,
+      "rms_um": 7.9768259854637344,
+      "max_um": 43.14578296829958,
+      "p95_um": 20.997426279158024,
+      "within_5um_pct": 87.0
+    },
+    {
+      "scenario": "localized",
+      "seed": 33,
+      "method": "RBF",
+      "points": 16,
+      "rms_um": 7.733460238758435,
+      "max_um": 41.983751408419735,
+      "p95_um": 20.25236885030769,
+      "within_5um_pct": 85.66666666666667
+    },
+    {
+      "scenario": "localized",
+      "seed": 33,
+      "method": "Uniform GP",
+      "points": 16,
+      "rms_um": 8.181216954628583,
+      "max_um": 44.10767398479024,
+      "p95_um": 21.302927014809477,
+      "within_5um_pct": 86.06666666666666
+    },
+    {
+      "scenario": "localized",
+      "seed": 33,
+      "method": "Adaptive GP",
+      "points": 16,
+      "rms_um": 8.181216954628583,
+      "max_um": 44.10767398479024,
+      "p95_um": 21.302927014809477,
+      "within_5um_pct": 86.06666666666666
+    },
+    {
+      "scenario": "localized",
+      "seed": 33,
+      "method": "Linear",
+      "points": 25,
+      "rms_um": 3.4520404567459613,
+      "max_um": 20.951290986262556,
+      "p95_um": 8.187637948887515,
+      "within_5um_pct": 91.60000000000001
+    },
+    {
+      "scenario": "localized",
+      "seed": 33,
+      "method": "RBF",
+      "points": 25,
+      "rms_um": 2.6392774042449267,
+      "max_um": 10.992774573515653,
+      "p95_um": 6.664537360230179,
+      "within_5um_pct": 91.13333333333333
+    },
+    {
+      "scenario": "localized",
+      "seed": 33,
+      "method": "Uniform GP",
+      "points": 25,
+      "rms_um": 2.5045403620300157,
+      "max_um": 10.923730106690124,
+      "p95_um": 5.911796571670955,
+      "within_5um_pct": 93.26666666666667
+    },
+    {
+      "scenario": "localized",
+      "seed": 33,
+      "method": "Adaptive GP",
+      "points": 25,
+      "rms_um": 1.7541155701489175,
+      "max_um": 6.364803824475884,
+      "p95_um": 3.91678425308136,
+      "within_5um_pct": 97.66666666666667
+    },
+    {
+      "scenario": "localized",
+      "seed": 33,
+      "method": "Linear",
+      "points": 36,
+      "rms_um": 3.6413419619115786,
+      "max_um": 23.385634541323927,
+      "p95_um": 6.9895957627101035,
+      "within_5um_pct": 92.26666666666667
+    },
+    {
+      "scenario": "localized",
+      "seed": 33,
+      "method": "RBF",
+      "points": 36,
+      "rms_um": 2.821517949925378,
+      "max_um": 17.426085387118654,
+      "p95_um": 5.3470199063962855,
+      "within_5um_pct": 94.46666666666667
+    },
+    {
+      "scenario": "localized",
+      "seed": 33,
+      "method": "Uniform GP",
+      "points": 36,
+      "rms_um": 2.879106757798037,
+      "max_um": 17.018663582391145,
+      "p95_um": 5.496717532673119,
+      "within_5um_pct": 94.26666666666667
+    },
+    {
+      "scenario": "localized",
+      "seed": 33,
+      "method": "Adaptive GP",
+      "points": 36,
+      "rms_um": 0.975171590501702,
+      "max_um": 2.1060940969977304,
+      "p95_um": 1.6259793640277482,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "localized",
+      "seed": 33,
+      "method": "Linear",
+      "points": 49,
+      "rms_um": 2.519308268936743,
+      "max_um": 14.256047161596728,
+      "p95_um": 6.015262603996384,
+      "within_5um_pct": 93.60000000000001
+    },
+    {
+      "scenario": "localized",
+      "seed": 33,
+      "method": "RBF",
+      "points": 49,
+      "rms_um": 1.2491725736465014,
+      "max_um": 8.569645602293152,
+      "p95_um": 2.192414553867849,
+      "within_5um_pct": 99.06666666666666
+    },
+    {
+      "scenario": "localized",
+      "seed": 33,
+      "method": "Uniform GP",
+      "points": 49,
+      "rms_um": 1.4082652302996854,
+      "max_um": 7.085414107933976,
+      "p95_um": 2.447337701478739,
+      "within_5um_pct": 99.26666666666667
+    },
+    {
+      "scenario": "localized",
+      "seed": 33,
+      "method": "Adaptive GP",
+      "points": 49,
+      "rms_um": 0.9017449665977165,
+      "max_um": 2.0917799010587603,
+      "p95_um": 1.5694937558019368,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "localized",
+      "seed": 33,
+      "method": "Linear",
+      "points": 64,
+      "rms_um": 2.0915478187562373,
+      "max_um": 15.00725633117155,
+      "p95_um": 3.945229833440553,
+      "within_5um_pct": 96.6
+    },
+    {
+      "scenario": "localized",
+      "seed": 33,
+      "method": "RBF",
+      "points": 64,
+      "rms_um": 1.1144329560879822,
+      "max_um": 7.371357777689544,
+      "p95_um": 1.8646924439366757,
+      "within_5um_pct": 98.73333333333333
+    },
+    {
+      "scenario": "localized",
+      "seed": 33,
+      "method": "Uniform GP",
+      "points": 64,
+      "rms_um": 1.05388991895938,
+      "max_um": 5.511310717851348,
+      "p95_um": 1.7990634317986296,
+      "within_5um_pct": 99.6
+    },
+    {
+      "scenario": "localized",
+      "seed": 33,
+      "method": "Adaptive GP",
+      "points": 64,
+      "rms_um": 0.8183908228782024,
+      "max_um": 2.2285372981106977,
+      "p95_um": 1.5442887039840034,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "localized",
+      "seed": 33,
+      "method": "Linear",
+      "points": 81,
+      "rms_um": 1.7136556326984933,
+      "max_um": 12.131624974233128,
+      "p95_um": 3.665817113948272,
+      "within_5um_pct": 97.06666666666666
+    },
+    {
+      "scenario": "localized",
+      "seed": 33,
+      "method": "RBF",
+      "points": 81,
+      "rms_um": 0.685873922735125,
+      "max_um": 3.6811589690443416,
+      "p95_um": 1.214425671261818,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "localized",
+      "seed": 33,
+      "method": "Uniform GP",
+      "points": 81,
+      "rms_um": 0.7209899334848338,
+      "max_um": 2.345163027686592,
+      "p95_um": 1.2934625780925317,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "localized",
+      "seed": 33,
+      "method": "Adaptive GP",
+      "points": 81,
+      "rms_um": 0.6931408635910219,
+      "max_um": 2.077943934484544,
+      "p95_um": 1.2669398893377064,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "localized",
+      "seed": 33,
+      "method": "Linear",
+      "points": 100,
+      "rms_um": 1.2017486597606042,
+      "max_um": 6.8992772468278005,
+      "p95_um": 2.632170256643852,
+      "within_5um_pct": 99.2
+    },
+    {
+      "scenario": "localized",
+      "seed": 33,
+      "method": "RBF",
+      "points": 100,
+      "rms_um": 0.6258993057677577,
+      "max_um": 1.7574294849548586,
+      "p95_um": 1.0967651034759216,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "localized",
+      "seed": 33,
+      "method": "Uniform GP",
+      "points": 100,
+      "rms_um": 0.6846225634484875,
+      "max_um": 1.931232695127322,
+      "p95_um": 1.2332961838338736,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "localized",
+      "seed": 33,
+      "method": "Adaptive GP",
+      "points": 100,
+      "rms_um": 0.6711847919568977,
+      "max_um": 2.130617537765065,
+      "p95_um": 1.1723730546004558,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "mixed",
+      "seed": 11,
+      "method": "Linear",
+      "points": 16,
+      "rms_um": 7.422122917275324,
+      "max_um": 39.214937345493716,
+      "p95_um": 15.63575657758429,
+      "within_5um_pct": 80.60000000000001
+    },
+    {
+      "scenario": "mixed",
+      "seed": 11,
+      "method": "RBF",
+      "points": 16,
+      "rms_um": 6.767569532909379,
+      "max_um": 37.633154322112894,
+      "p95_um": 13.786978437877629,
+      "within_5um_pct": 83.8
+    },
+    {
+      "scenario": "mixed",
+      "seed": 11,
+      "method": "Uniform GP",
+      "points": 16,
+      "rms_um": 7.159436165517785,
+      "max_um": 38.34109149052129,
+      "p95_um": 14.776516300618315,
+      "within_5um_pct": 78.73333333333333
+    },
+    {
+      "scenario": "mixed",
+      "seed": 11,
+      "method": "Adaptive GP",
+      "points": 16,
+      "rms_um": 7.159436165517785,
+      "max_um": 38.34109149052129,
+      "p95_um": 14.776516300618315,
+      "within_5um_pct": 78.73333333333333
+    },
+    {
+      "scenario": "mixed",
+      "seed": 11,
+      "method": "Linear",
+      "points": 25,
+      "rms_um": 3.965900574944003,
+      "max_um": 15.406114558692435,
+      "p95_um": 9.524911715787606,
+      "within_5um_pct": 86.0
+    },
+    {
+      "scenario": "mixed",
+      "seed": 11,
+      "method": "RBF",
+      "points": 25,
+      "rms_um": 3.7556246440125634,
+      "max_um": 14.977737783940603,
+      "p95_um": 9.842335635985574,
+      "within_5um_pct": 87.8
+    },
+    {
+      "scenario": "mixed",
+      "seed": 11,
+      "method": "Uniform GP",
+      "points": 25,
+      "rms_um": 4.127198968793407,
+      "max_um": 12.389417963717378,
+      "p95_um": 8.758876706774483,
+      "within_5um_pct": 79.60000000000001
+    },
+    {
+      "scenario": "mixed",
+      "seed": 11,
+      "method": "Adaptive GP",
+      "points": 25,
+      "rms_um": 6.737065759091035,
+      "max_um": 37.95881815559744,
+      "p95_um": 14.409386914367861,
+      "within_5um_pct": 86.86666666666667
+    },
+    {
+      "scenario": "mixed",
+      "seed": 11,
+      "method": "Linear",
+      "points": 36,
+      "rms_um": 4.843919138011713,
+      "max_um": 30.030043388942104,
+      "p95_um": 7.223224017614552,
+      "within_5um_pct": 91.26666666666667
+    },
+    {
+      "scenario": "mixed",
+      "seed": 11,
+      "method": "RBF",
+      "points": 36,
+      "rms_um": 4.1532371538176225,
+      "max_um": 26.142974418558037,
+      "p95_um": 5.699332989968734,
+      "within_5um_pct": 93.13333333333334
+    },
+    {
+      "scenario": "mixed",
+      "seed": 11,
+      "method": "Uniform GP",
+      "points": 36,
+      "rms_um": 4.663538848476657,
+      "max_um": 25.389100256903507,
+      "p95_um": 8.407905610902493,
+      "within_5um_pct": 85.8
+    },
+    {
+      "scenario": "mixed",
+      "seed": 11,
+      "method": "Adaptive GP",
+      "points": 36,
+      "rms_um": 1.786242319107463,
+      "max_um": 6.02794820035638,
+      "p95_um": 3.459750249850282,
+      "within_5um_pct": 98.86666666666667
+    },
+    {
+      "scenario": "mixed",
+      "seed": 11,
+      "method": "Linear",
+      "points": 49,
+      "rms_um": 2.400476314189267,
+      "max_um": 14.152834282793009,
+      "p95_um": 5.40714292637713,
+      "within_5um_pct": 94.19999999999999
+    },
+    {
+      "scenario": "mixed",
+      "seed": 11,
+      "method": "RBF",
+      "points": 49,
+      "rms_um": 1.3631805319582686,
+      "max_um": 6.603962218082092,
+      "p95_um": 3.251904738469439,
+      "within_5um_pct": 99.13333333333333
+    },
+    {
+      "scenario": "mixed",
+      "seed": 11,
+      "method": "Uniform GP",
+      "points": 49,
+      "rms_um": 2.215695943092908,
+      "max_um": 7.814183160832949,
+      "p95_um": 5.00704074365254,
+      "within_5um_pct": 94.93333333333334
+    },
+    {
+      "scenario": "mixed",
+      "seed": 11,
+      "method": "Adaptive GP",
+      "points": 49,
+      "rms_um": 1.6580247895976403,
+      "max_um": 4.118419106440425,
+      "p95_um": 3.0597697408008298,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "mixed",
+      "seed": 11,
+      "method": "Linear",
+      "points": 64,
+      "rms_um": 2.60965541552135,
+      "max_um": 18.332144053976275,
+      "p95_um": 5.082963524612922,
+      "within_5um_pct": 94.73333333333333
+    },
+    {
+      "scenario": "mixed",
+      "seed": 11,
+      "method": "RBF",
+      "points": 64,
+      "rms_um": 1.530974600355483,
+      "max_um": 10.113268931673975,
+      "p95_um": 3.315126031028585,
+      "within_5um_pct": 97.8
+    },
+    {
+      "scenario": "mixed",
+      "seed": 11,
+      "method": "Uniform GP",
+      "points": 64,
+      "rms_um": 1.9379999706638025,
+      "max_um": 7.845899646296989,
+      "p95_um": 4.518568682202348,
+      "within_5um_pct": 96.93333333333334
+    },
+    {
+      "scenario": "mixed",
+      "seed": 11,
+      "method": "Adaptive GP",
+      "points": 64,
+      "rms_um": 1.1760979788201755,
+      "max_um": 3.4261810444097476,
+      "p95_um": 2.2461572781804278,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "mixed",
+      "seed": 11,
+      "method": "Linear",
+      "points": 81,
+      "rms_um": 2.0202067548312304,
+      "max_um": 13.077506750712217,
+      "p95_um": 3.8364567515323302,
+      "within_5um_pct": 96.6
+    },
+    {
+      "scenario": "mixed",
+      "seed": 11,
+      "method": "RBF",
+      "points": 81,
+      "rms_um": 0.9527565677921468,
+      "max_um": 5.017398384755082,
+      "p95_um": 1.6639424150572641,
+      "within_5um_pct": 99.93333333333332
+    },
+    {
+      "scenario": "mixed",
+      "seed": 11,
+      "method": "Uniform GP",
+      "points": 81,
+      "rms_um": 1.3546676406188518,
+      "max_um": 5.429999605777471,
+      "p95_um": 2.523640021249173,
+      "within_5um_pct": 99.66666666666667
+    },
+    {
+      "scenario": "mixed",
+      "seed": 11,
+      "method": "Adaptive GP",
+      "points": 81,
+      "rms_um": 0.8747846538697036,
+      "max_um": 2.92934128885334,
+      "p95_um": 1.610232599728267,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "mixed",
+      "seed": 11,
+      "method": "Linear",
+      "points": 100,
+      "rms_um": 1.4012957543565183,
+      "max_um": 9.873915885612826,
+      "p95_um": 2.675403488226101,
+      "within_5um_pct": 97.93333333333332
+    },
+    {
+      "scenario": "mixed",
+      "seed": 11,
+      "method": "RBF",
+      "points": 100,
+      "rms_um": 0.7047156898763203,
+      "max_um": 3.4170853671688457,
+      "p95_um": 1.465359592077284,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "mixed",
+      "seed": 11,
+      "method": "Uniform GP",
+      "points": 100,
+      "rms_um": 0.9145668367918975,
+      "max_um": 3.989756404068845,
+      "p95_um": 1.6477354205373955,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "mixed",
+      "seed": 11,
+      "method": "Adaptive GP",
+      "points": 100,
+      "rms_um": 0.7539605509478973,
+      "max_um": 2.530712851096232,
+      "p95_um": 1.3052574618624144,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "mixed",
+      "seed": 22,
+      "method": "Linear",
+      "points": 16,
+      "rms_um": 4.9901264615143885,
+      "max_um": 34.80300233583094,
+      "p95_um": 8.773532027400815,
+      "within_5um_pct": 80.33333333333333
+    },
+    {
+      "scenario": "mixed",
+      "seed": 22,
+      "method": "RBF",
+      "points": 16,
+      "rms_um": 4.81708112546978,
+      "max_um": 32.99809569196989,
+      "p95_um": 8.922066536981818,
+      "within_5um_pct": 81.39999999999999
+    },
+    {
+      "scenario": "mixed",
+      "seed": 22,
+      "method": "Uniform GP",
+      "points": 16,
+      "rms_um": 5.031268889736815,
+      "max_um": 33.90632436988888,
+      "p95_um": 8.570505231404274,
+      "within_5um_pct": 78.26666666666667
+    },
+    {
+      "scenario": "mixed",
+      "seed": 22,
+      "method": "Adaptive GP",
+      "points": 16,
+      "rms_um": 5.031268889736815,
+      "max_um": 33.90632436988888,
+      "p95_um": 8.570505231404274,
+      "within_5um_pct": 78.26666666666667
+    },
+    {
+      "scenario": "mixed",
+      "seed": 22,
+      "method": "Linear",
+      "points": 25,
+      "rms_um": 4.801499962110769,
+      "max_um": 38.57052598106738,
+      "p95_um": 8.241619001659725,
+      "within_5um_pct": 89.06666666666668
+    },
+    {
+      "scenario": "mixed",
+      "seed": 22,
+      "method": "RBF",
+      "points": 25,
+      "rms_um": 4.447039767177343,
+      "max_um": 39.09514942767358,
+      "p95_um": 7.390195159869422,
+      "within_5um_pct": 91.33333333333333
+    },
+    {
+      "scenario": "mixed",
+      "seed": 22,
+      "method": "Uniform GP",
+      "points": 25,
+      "rms_um": 5.168154263054653,
+      "max_um": 38.761668665544065,
+      "p95_um": 8.592826177705508,
+      "within_5um_pct": 80.60000000000001
+    },
+    {
+      "scenario": "mixed",
+      "seed": 22,
+      "method": "Adaptive GP",
+      "points": 25,
+      "rms_um": 4.229769784051109,
+      "max_um": 32.66539343834582,
+      "p95_um": 7.966362735398152,
+      "within_5um_pct": 89.26666666666667
+    },
+    {
+      "scenario": "mixed",
+      "seed": 22,
+      "method": "Linear",
+      "points": 36,
+      "rms_um": 3.744276599476935,
+      "max_um": 28.309197887544325,
+      "p95_um": 5.542706567286457,
+      "within_5um_pct": 94.6
+    },
+    {
+      "scenario": "mixed",
+      "seed": 22,
+      "method": "RBF",
+      "points": 36,
+      "rms_um": 3.426451298747115,
+      "max_um": 25.35310621261951,
+      "p95_um": 7.6003564915364565,
+      "within_5um_pct": 92.26666666666667
+    },
+    {
+      "scenario": "mixed",
+      "seed": 22,
+      "method": "Uniform GP",
+      "points": 36,
+      "rms_um": 4.287146357238116,
+      "max_um": 24.57671971460236,
+      "p95_um": 8.482311921085271,
+      "within_5um_pct": 84.46666666666667
+    },
+    {
+      "scenario": "mixed",
+      "seed": 22,
+      "method": "Adaptive GP",
+      "points": 36,
+      "rms_um": 2.705775608481499,
+      "max_um": 8.626198147861793,
+      "p95_um": 5.340827134488313,
+      "within_5um_pct": 93.26666666666667
+    },
+    {
+      "scenario": "mixed",
+      "seed": 22,
+      "method": "Linear",
+      "points": 49,
+      "rms_um": 2.7298320088459826,
+      "max_um": 25.29439978646712,
+      "p95_um": 3.789628796375572,
+      "within_5um_pct": 96.0
+    },
+    {
+      "scenario": "mixed",
+      "seed": 22,
+      "method": "RBF",
+      "points": 49,
+      "rms_um": 2.657287236306792,
+      "max_um": 23.288884429418353,
+      "p95_um": 5.267877510145597,
+      "within_5um_pct": 94.66666666666667
+    },
+    {
+      "scenario": "mixed",
+      "seed": 22,
+      "method": "Uniform GP",
+      "points": 49,
+      "rms_um": 3.3566986736659254,
+      "max_um": 21.691511101720806,
+      "p95_um": 6.493287548801027,
+      "within_5um_pct": 89.66666666666666
+    },
+    {
+      "scenario": "mixed",
+      "seed": 22,
+      "method": "Adaptive GP",
+      "points": 49,
+      "rms_um": 1.6285535922021614,
+      "max_um": 4.7818909314169815,
+      "p95_um": 3.1220854353330187,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "mixed",
+      "seed": 22,
+      "method": "Linear",
+      "points": 64,
+      "rms_um": 2.192829368010195,
+      "max_um": 19.97213161949048,
+      "p95_um": 4.115594226652309,
+      "within_5um_pct": 95.8
+    },
+    {
+      "scenario": "mixed",
+      "seed": 22,
+      "method": "RBF",
+      "points": 64,
+      "rms_um": 1.7477587545489481,
+      "max_um": 16.96698406578372,
+      "p95_um": 3.4526682334641365,
+      "within_5um_pct": 96.66666666666667
+    },
+    {
+      "scenario": "mixed",
+      "seed": 22,
+      "method": "Uniform GP",
+      "points": 64,
+      "rms_um": 2.1862794665318313,
+      "max_um": 14.016165554518006,
+      "p95_um": 4.712102557906613,
+      "within_5um_pct": 95.73333333333333
+    },
+    {
+      "scenario": "mixed",
+      "seed": 22,
+      "method": "Adaptive GP",
+      "points": 64,
+      "rms_um": 1.2535894585883256,
+      "max_um": 3.1673073703314323,
+      "p95_um": 2.3017137256413793,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "mixed",
+      "seed": 22,
+      "method": "Linear",
+      "points": 81,
+      "rms_um": 2.361678828101079,
+      "max_um": 23.01608537443144,
+      "p95_um": 4.582236774451038,
+      "within_5um_pct": 95.8
+    },
+    {
+      "scenario": "mixed",
+      "seed": 22,
+      "method": "RBF",
+      "points": 81,
+      "rms_um": 1.710051428786301,
+      "max_um": 16.450019021285453,
+      "p95_um": 3.3743933367374312,
+      "within_5um_pct": 98.26666666666667
+    },
+    {
+      "scenario": "mixed",
+      "seed": 22,
+      "method": "Uniform GP",
+      "points": 81,
+      "rms_um": 1.836105158081763,
+      "max_um": 13.956392037602114,
+      "p95_um": 3.5836164185111303,
+      "within_5um_pct": 98.13333333333333
+    },
+    {
+      "scenario": "mixed",
+      "seed": 22,
+      "method": "Adaptive GP",
+      "points": 81,
+      "rms_um": 0.891317820687556,
+      "max_um": 2.957335580109248,
+      "p95_um": 1.652936535346081,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "mixed",
+      "seed": 22,
+      "method": "Linear",
+      "points": 100,
+      "rms_um": 1.2828596998085895,
+      "max_um": 12.22735431368092,
+      "p95_um": 2.1496179919042535,
+      "within_5um_pct": 99.06666666666666
+    },
+    {
+      "scenario": "mixed",
+      "seed": 22,
+      "method": "RBF",
+      "points": 100,
+      "rms_um": 0.8280811017836005,
+      "max_um": 8.094596183249026,
+      "p95_um": 1.3596767269428005,
+      "within_5um_pct": 99.6
+    },
+    {
+      "scenario": "mixed",
+      "seed": 22,
+      "method": "Uniform GP",
+      "points": 100,
+      "rms_um": 0.9815394589227447,
+      "max_um": 4.51354216883748,
+      "p95_um": 1.8032123064228927,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "mixed",
+      "seed": 22,
+      "method": "Adaptive GP",
+      "points": 100,
+      "rms_um": 0.7556242759234282,
+      "max_um": 1.820329338098503,
+      "p95_um": 1.3378768417656488,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "mixed",
+      "seed": 33,
+      "method": "Linear",
+      "points": 16,
+      "rms_um": 8.269879335151144,
+      "max_um": 41.85073333263171,
+      "p95_um": 19.913964706873987,
+      "within_5um_pct": 76.93333333333334
+    },
+    {
+      "scenario": "mixed",
+      "seed": 33,
+      "method": "RBF",
+      "points": 16,
+      "rms_um": 7.951222096316413,
+      "max_um": 41.526093269635375,
+      "p95_um": 19.095378049274224,
+      "within_5um_pct": 77.93333333333334
+    },
+    {
+      "scenario": "mixed",
+      "seed": 33,
+      "method": "Uniform GP",
+      "points": 16,
+      "rms_um": 8.474321756114904,
+      "max_um": 43.26548187407082,
+      "p95_um": 20.366519021117956,
+      "within_5um_pct": 76.2
+    },
+    {
+      "scenario": "mixed",
+      "seed": 33,
+      "method": "Adaptive GP",
+      "points": 16,
+      "rms_um": 8.474321756114904,
+      "max_um": 43.26548187407082,
+      "p95_um": 20.366519021117956,
+      "within_5um_pct": 76.2
+    },
+    {
+      "scenario": "mixed",
+      "seed": 33,
+      "method": "Linear",
+      "points": 25,
+      "rms_um": 3.6555655706636307,
+      "max_um": 20.263329125808305,
+      "p95_um": 7.575220879754361,
+      "within_5um_pct": 91.26666666666667
+    },
+    {
+      "scenario": "mixed",
+      "seed": 33,
+      "method": "RBF",
+      "points": 25,
+      "rms_um": 2.7375070087061757,
+      "max_um": 10.623193700097417,
+      "p95_um": 6.5291683407122525,
+      "within_5um_pct": 91.4
+    },
+    {
+      "scenario": "mixed",
+      "seed": 33,
+      "method": "Uniform GP",
+      "points": 25,
+      "rms_um": 3.5686077961240237,
+      "max_um": 10.194031109096825,
+      "p95_um": 7.596408184968027,
+      "within_5um_pct": 84.53333333333333
+    },
+    {
+      "scenario": "mixed",
+      "seed": 33,
+      "method": "Adaptive GP",
+      "points": 25,
+      "rms_um": 7.984914476618563,
+      "max_um": 42.661197907961764,
+      "p95_um": 19.946707640959303,
+      "within_5um_pct": 86.8
+    },
+    {
+      "scenario": "mixed",
+      "seed": 33,
+      "method": "Linear",
+      "points": 36,
+      "rms_um": 3.7746328054735003,
+      "max_um": 23.00398415285432,
+      "p95_um": 6.84613672322959,
+      "within_5um_pct": 91.33333333333333
+    },
+    {
+      "scenario": "mixed",
+      "seed": 33,
+      "method": "RBF",
+      "points": 36,
+      "rms_um": 2.8736853334220176,
+      "max_um": 17.40592735837835,
+      "p95_um": 5.454623401642946,
+      "within_5um_pct": 94.39999999999999
+    },
+    {
+      "scenario": "mixed",
+      "seed": 33,
+      "method": "Uniform GP",
+      "points": 36,
+      "rms_um": 3.662471737128892,
+      "max_um": 16.98279944550962,
+      "p95_um": 7.0899845206583,
+      "within_5um_pct": 87.6
+    },
+    {
+      "scenario": "mixed",
+      "seed": 33,
+      "method": "Adaptive GP",
+      "points": 36,
+      "rms_um": 3.5798867041958906,
+      "max_um": 19.353906358335525,
+      "p95_um": 7.216622595251259,
+      "within_5um_pct": 93.60000000000001
+    },
+    {
+      "scenario": "mixed",
+      "seed": 33,
+      "method": "Linear",
+      "points": 49,
+      "rms_um": 2.7152736366899473,
+      "max_um": 14.190944914919822,
+      "p95_um": 6.300854482179644,
+      "within_5um_pct": 93.66666666666667
+    },
+    {
+      "scenario": "mixed",
+      "seed": 33,
+      "method": "RBF",
+      "points": 49,
+      "rms_um": 1.3368397690509408,
+      "max_um": 8.524063559431346,
+      "p95_um": 2.306390917371718,
+      "within_5um_pct": 99.06666666666666
+    },
+    {
+      "scenario": "mixed",
+      "seed": 33,
+      "method": "Uniform GP",
+      "points": 49,
+      "rms_um": 2.3792942116250817,
+      "max_um": 8.399429825959155,
+      "p95_um": 4.716103743960767,
+      "within_5um_pct": 95.46666666666667
+    },
+    {
+      "scenario": "mixed",
+      "seed": 33,
+      "method": "Adaptive GP",
+      "points": 49,
+      "rms_um": 1.6585260536306838,
+      "max_um": 5.568642345629536,
+      "p95_um": 3.0774162809371814,
+      "within_5um_pct": 99.93333333333332
+    },
+    {
+      "scenario": "mixed",
+      "seed": 33,
+      "method": "Linear",
+      "points": 64,
+      "rms_um": 2.182210870540254,
+      "max_um": 14.775779801133716,
+      "p95_um": 4.054211847723829,
+      "within_5um_pct": 96.39999999999999
+    },
+    {
+      "scenario": "mixed",
+      "seed": 33,
+      "method": "RBF",
+      "points": 64,
+      "rms_um": 1.1310947785032797,
+      "max_um": 7.352389893703683,
+      "p95_um": 1.87050719332612,
+      "within_5um_pct": 98.73333333333333
+    },
+    {
+      "scenario": "mixed",
+      "seed": 33,
+      "method": "Uniform GP",
+      "points": 64,
+      "rms_um": 1.6317168159876476,
+      "max_um": 6.788525834774596,
+      "p95_um": 3.5650145212004127,
+      "within_5um_pct": 98.06666666666666
+    },
+    {
+      "scenario": "mixed",
+      "seed": 33,
+      "method": "Adaptive GP",
+      "points": 64,
+      "rms_um": 1.2129488734827616,
+      "max_um": 3.4331664302381477,
+      "p95_um": 2.423579395172033,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "mixed",
+      "seed": 33,
+      "method": "Linear",
+      "points": 81,
+      "rms_um": 1.7779936984492377,
+      "max_um": 11.932424683160221,
+      "p95_um": 3.6972614932206906,
+      "within_5um_pct": 96.93333333333334
+    },
+    {
+      "scenario": "mixed",
+      "seed": 33,
+      "method": "RBF",
+      "points": 81,
+      "rms_um": 0.7196994703549111,
+      "max_um": 3.665226117832491,
+      "p95_um": 1.262859324588252,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "mixed",
+      "seed": 33,
+      "method": "Uniform GP",
+      "points": 81,
+      "rms_um": 1.177245964981405,
+      "max_um": 5.680973363206824,
+      "p95_um": 2.244432019292556,
+      "within_5um_pct": 99.73333333333333
+    },
+    {
+      "scenario": "mixed",
+      "seed": 33,
+      "method": "Adaptive GP",
+      "points": 81,
+      "rms_um": 0.8405519279468265,
+      "max_um": 2.5958604780548913,
+      "p95_um": 1.548308621453386,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "mixed",
+      "seed": 33,
+      "method": "Linear",
+      "points": 100,
+      "rms_um": 1.2466557107162028,
+      "max_um": 6.76905963353669,
+      "p95_um": 2.622312357047711,
+      "within_5um_pct": 99.13333333333333
+    },
+    {
+      "scenario": "mixed",
+      "seed": 33,
+      "method": "RBF",
+      "points": 100,
+      "rms_um": 0.6308957062868152,
+      "max_um": 1.7540824297766064,
+      "p95_um": 1.1172096036723782,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "mixed",
+      "seed": 33,
+      "method": "Uniform GP",
+      "points": 100,
+      "rms_um": 0.9118172703851166,
+      "max_um": 3.824743545453566,
+      "p95_um": 1.6696913453152584,
+      "within_5um_pct": 100.0
+    },
+    {
+      "scenario": "mixed",
+      "seed": 33,
+      "method": "Adaptive GP",
+      "points": 100,
+      "rms_um": 0.6809926558094661,
+      "max_um": 1.6996500922299456,
+      "p95_um": 1.1399374420689836,
+      "within_5um_pct": 100.0
+    }
+  ]
+}
